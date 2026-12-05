@@ -11,19 +11,20 @@ proxies:
   type: hysteria2
   password: 41edb44c8e
   sni: srv-17e124.21freedom.net
-  skip-cert-verify: false
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: vps3.nemnogogo.com
+  server: 145.249.109.248
   port: 443
   udp: true
   type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  flow: xtls-rprx-vision
   tls: true
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
+  reality-opts:
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+  servername: mcsp.67resserv67.info
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
