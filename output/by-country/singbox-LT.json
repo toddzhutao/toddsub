@@ -14,7 +14,7 @@
         "server_name": "ac41bet.lt1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,

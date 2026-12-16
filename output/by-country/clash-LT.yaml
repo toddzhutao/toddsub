@@ -15,7 +15,7 @@ proxies:
     public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
     short-id: 392a64e80208ccbf
   servername: ac41bet.lt1.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
