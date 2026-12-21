@@ -4,24 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.21.57.86",
+      "server": "US032024.ssgreen.org",
       "server_port": 443,
-      "uuid": "bc591bd5-3fc9-9f3e-b194-939100000004",
+      "uuid": "124b31ea-42e6-44cd-9f8a-460c1c681a18",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "flow-turbo-727.deloy10120.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "US032024.ssgreen.org",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
+        "path": "/wes",
         "headers": {
-          "Host": "flow-turbo-727.deloy10120.workers.dev"
+          "Host": "US032024.ssgreen.org"
         }
       }
     },
