@@ -4,22 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "US032024.ssgreen.org",
-      "server_port": 443,
-      "uuid": "124b31ea-42e6-44cd-9f8a-460c1c681a18",
-      "security": "auto",
+      "type": "trojan",
+      "tag": "🇨🇳 CN 01 - xiaohe",
+      "server": "172.67.128.53",
+      "server_port": 2087,
+      "password": "c08498df-c401-4371-b517-159ccd497137",
       "tls": {
         "enabled": true,
-        "server_name": "US032024.ssgreen.org",
-        "insecure": false
+        "server_name": "vota-hp92.kabe-j644wz.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/wes",
+        "path": "/stream/DEVCOP/159ccd497137/loc-0?ed=2048",
         "headers": {
-          "Host": "US032024.ssgreen.org"
+          "Host": "vota-hp92.kabe-j644wz.workers.dev"
         }
       }
     },
@@ -28,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇨🇳 CN 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇨🇳 CN 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
