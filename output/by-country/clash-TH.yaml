@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: 82.110.49.16
+  server: 82.110.49.7
   port: 52014
   udp: true
   type: vless
@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  server: 82.110.49.7
+  server: 82.110.49.16
   port: 52014
   udp: true
   type: vless
@@ -57,6 +57,17 @@ proxies:
   port: 80
   udp: true
   type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
   uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
@@ -73,6 +84,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - xiaohe
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,5 +95,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - xiaohe
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 06 - xiaohe
 rules:
 - MATCH,PROXIES
